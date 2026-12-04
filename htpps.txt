@@ -1,0 +1,2 @@
+http://localhost/morphi/
+http://localhost/morphi/?vista=cocina
